@@ -1,0 +1,24 @@
+# Local records, weight tickets, exports and backups must never be shared through Git.
+**/data/
+**/photos/
+**/backups/
+dist/
+.test-output/
+*.log
+*.tmp
+*.xlsx
+*.xls
+*.csv
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.zip
+*.lnk
+.env
+.env.*
+!.env.example
+node_modules/
+Thumbs.db
+Desktop.ini
